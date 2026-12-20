@@ -4,7 +4,7 @@
 
 The new **Accuracy first** setting is the default for local Egyptian Arabic input on both platforms. **Faster draft** uses the previous decoder settings. On the S25 FE the wider window passed both mixed-language tests. The seven-second test took 13.39 seconds with 277.7 MiB maximum sampled worker PSS. The silence and 15-second test together took 16.72 seconds. The worker exited after use. These phone samples included memory pressure and are individual observations.
 
-The Windows test with integrity verification took 12.86 seconds during concurrent builds and benchmarking. Use the [speech guide](../speech/README.md) for context and test scope.
+The isolated Windows helper took 4.76, 4.69 and 4.71 seconds, with peak working set of 257.3 MiB and peak commit of 573.4 MiB. The separate Rust test with integrity verification took 12.86 seconds during concurrent builds and benchmarking. That loaded run is not directly comparable to the isolated helper. Use the [speech guide](../speech/README.md) for context and test scope.
 
 ## 0.10 comparison
 
@@ -47,6 +47,8 @@ The main app process used **68.6 MiB median PSS**, ranging from 61.3 to 74.2 MiB
 
 A 900.5-second trace recorded 60 samples while building, testing and upgrading. The phone's whole-device battery indicator moved from 55% to 52%. Wireless debugging, installation, other device activity and synthetic decoding overlap this trace. It cannot establish RUSTYDAY's battery drain. Multiple Windows builds ran concurrently for part of the trace.
 
+A separate Windows-only idle check ran for 900.1 seconds on the installed 0.10 client before its voice-only upgrade. The 61 samples showed one process throughout. Working set was 24.05 MiB median, 25.18 MiB maximum and 23.89 MiB at the end. CPU readings rounded to zero at this sampling resolution. Other builds and separate command-line tests ran on the computer during the trace.
+
 The included desktop/smoke/Observe.ps1 logs process counts, sampled memory, CPU, optional Android PSS and battery level without reading titles or planner content. Use a new CSV path per scenario. Only sample one client version at a time for a clean comparison.
 
 ~~~powershell
@@ -55,7 +57,7 @@ The included desktop/smoke/Observe.ps1 logs process counts, sampled memory, CPU,
 .\desktop\smoke\Observe.ps1 -DurationSeconds 28800 -Scenario overnight -Report overnight.csv
 ~~~
 
-These commands measure the current workload. They never start a timer, call a provider or change device power settings. Add AndroidSerial only for an authorized test device. A clean idle trace, a real hour of focus, simultaneous provider accounting, overnight delivery and app-specific battery measurements remain open.
+These commands measure the current workload. They never start a timer, call a provider or change device power settings. Add AndroidSerial only for an authorized test device. An idle repeat after the upgrade, a real hour of focus, simultaneous provider accounting, overnight delivery and app-specific battery measurements remain open.
 
 ## Earlier 0.7 reference measurements
 

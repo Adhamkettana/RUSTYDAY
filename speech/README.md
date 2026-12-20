@@ -22,6 +22,21 @@ The CMake project pins the [whisper.cpp v1.8.3 source](https://github.com/ggml-o
 
 Version 0.11 uses **Accuracy first** by default for Egyptian Arabic. It increases the analysis window to at least 450 encoder frames and allows 160 frames of padding. **Faster draft** retains the earlier minimum of 192 frames and 64 frames of padding. English uses the shorter window. Both options use exactly one installed pack and one pass per recording. The local selection persists on the current device.
 
+## Egyptian Arabic evaluation
+
+We compared both settings on 26 public [ArzEn development clips](https://huggingface.co/datasets/marioraafat10/arzen-clean) from 13 speakers. The two batches used the first and second eligible utterance from each participant in speaker order. Eligible clips were 3–7.8 seconds long and contained at least six words. Alternating speakers contributed mixed utterances with 1–3 Latin-script words or Arabic-only utterances. This small development sample is useful for regression testing. It does not predict accuracy on any individual phone.
+
+| Measure | Faster draft | Accuracy first |
+|---|---:|---:|
+| Word edits over 278 reference words | 84 (30.2%) | 81 (29.1%) |
+| Arabic word edits over 257 Arabic-script words | 78 (30.4%) | 77 (30.0%) |
+| Character edits over 1,052 normalized characters | 167 (15.9%) | 129 (12.3%) |
+| Character edits over 924 Arabic letters | 124 (13.4%) | 110 (11.9%) |
+
+The wider window reduced word errors on 11 clips, tied on eight and increased them on seven. Error rates use summed edit distance divided by summed reference length. We lowercased Latin letters, folded common alif, final ya and ta marbuta variants, removed punctuation and excluded spaces for character scores. The Arabic word metric keeps words containing Arabic letters. Spelling and word spacing affect these scores. Every draft remains editable.
+
+The installed Egyptian pack performed better on this comparison than the [dialectal v2 Q5_0 alternative](https://huggingface.co/JoaoZaokk/whisper-large-v3-turbo-arabic-dialectal-v2-ggml), which made 307 normalized character edits in fast mode and 317 in wide mode. Only the Egyptian pack is used. No speech dataset, personal recordings, transcriptions or model weights are included in the repository.
+
 ## Inference since 0.10
 
 The CPU decoder uses one context and a single segment with no prompt history. The generated source adaptation in prepare.py binds a streaming reader to the encoder graph. Every encoder layer waits for the previous one. Six matrix buffers are reused for all 32 layers. Weights are expanded from Q5_0 into Q8_0 as each layer is read. The original integer values and scale are preserved. The installed model is unchanged. Windows uses the bundled CPU matrix kernels with the additional notice in LICENSE-sgemm.txt. The amount of audio work scales with speech duration and includes padding for the final word.
