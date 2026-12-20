@@ -1,0 +1,269 @@
+﻿build_status,key,name,scope,parent,initial,release,decision,behavior
+Area control,module.university,University,Account,,On,Release 1,Q20–22,"Plan lectures, assignments, exams and revision."
+Control present,module.university.subjects,Subjects,Account,module.university,On,Release 1,Q21,Enable subjects within University.
+Control present,module.university.exam_planning,Exam planning,Account,module.university,On,Release 1,Q21,Enable exam planning within University.
+Control present,module.university.assignments,Assignments,Account,module.university,On,Release 1,Q21,Enable assignments within University.
+Control present,module.university.revision,Revision,Account,module.university,On,Release 1,Q21,Enable revision within University.
+Area control,module.courses,Courses,Account,,On,Release 1,Q20–22,Track units and minimum daily progress for each learning goal.
+Control present,module.courses.manual_entry,Manual entry,Account,module.courses,On,Release 1,Q21,Enable manual entry within Courses.
+Control present,module.courses.url_import,Url import,Account,module.courses,Off,Release 1,Q21,Enable url import within Courses.
+Control present,module.courses.outline_import,Outline import,Account,module.courses,Off,Release 1,Q21,Enable outline import within Courses.
+Control present,module.courses.browser_progress,Browser progress,Account,module.courses,Off,Release 1,Q21,Enable browser progress within Courses.
+Control present,module.courses.minimums,Minimums,Account,module.courses,On,Release 1,Q21,Enable minimums within Courses.
+Area control,module.projects,Projects,Account,,Off,Release 1,Q20–22,Break work into deliverables with dependencies.
+Control present,module.projects.milestones,Milestones,Account,module.projects,Off,Release 1,Q21,Enable milestones within Projects.
+Control present,module.projects.work_sessions,Work sessions,Account,module.projects,Off,Release 1,Q21,Enable work sessions within Projects.
+Area control,module.fitness,Gym and fitness,Account,,Off,Release 1,Q20–22,Reserve workouts and recovery around commitments.
+Control present,module.fitness.workouts,Workouts,Account,module.fitness,Off,Release 1,Q21,Enable workouts within Gym and fitness.
+Control present,module.fitness.recovery,Recovery,Account,module.fitness,Off,Release 1,Q21,Enable recovery within Gym and fitness.
+Control present,module.fitness.progress,Progress,Account,module.fitness,Off,Release 1,Q21,Enable progress within Gym and fitness.
+Area control,module.sleep,Sleep,Account,,Off,Release 1,Q20–22,"Estimate day boundaries, naps and preparation windows."
+Control present,module.sleep.wake_detection,Wake detection,Account,module.sleep,Off,Release 1,Q21,Enable wake detection within Sleep.
+Control present,module.sleep.nap_detection,Nap detection,Account,module.sleep,Off,Release 1,Q21,Enable nap detection within Sleep.
+Control present,module.sleep.morning_routine,Morning routine,Account,module.sleep,Off,Release 1,Q21,Enable morning routine within Sleep.
+Control present,module.sleep.corrections,Corrections,Account,module.sleep,Off,Release 1,Q21,Enable corrections within Sleep.
+Area control,module.nutrition,Nutrition,Account,,Off,Release 1,Q20–22,Plan meals and track user-entered intake.
+Control present,module.nutrition.meals,Meals,Account,module.nutrition,Off,Release 1,Q21,Enable meals within Nutrition.
+Control present,module.nutrition.hydration,Hydration,Account,module.nutrition,Off,Release 1,Q21,Enable hydration within Nutrition.
+Control present,module.nutrition.calories,Calories,Account,module.nutrition,Off,Release 1,Q21,Enable calories within Nutrition.
+Area control,module.religion,Religion,Account,,Off,Release 1,Q20–22,Reserve chosen prayer times and track personal routines.
+Control present,module.religion.prayer_times,Prayer times,Account,module.religion,Off,Release 1,Q21,Enable prayer times within Religion.
+Control present,module.religion.quran,Quran,Account,module.religion,Off,Release 1,Q21,Enable quran within Religion.
+Control present,module.religion.habits,Habits,Account,module.religion,Off,Release 1,Q21,Enable habits within Religion.
+Area control,module.leisure,Entertainment,Account,,Off,Release 1,Q20–22,Protect downtime and distinguish it from distractions.
+Control present,module.leisure.gaming,Gaming,Account,module.leisure,Off,Release 1,Q21,Enable gaming within Entertainment.
+Control present,module.leisure.movies,Movies,Account,module.leisure,Off,Release 1,Q21,Enable movies within Entertainment.
+Control present,module.leisure.free_time,Free time,Account,module.leisure,Off,Release 1,Q21,Enable free time within Entertainment.
+Area control,module.social,Social life,Account,,Off,Release 1,Q20–22,"Schedule outings, travel and family commitments."
+Control present,module.social.outings,Outings,Account,module.social,Off,Release 1,Q21,Enable outings within Social life.
+Control present,module.social.relationships,Relationships,Account,module.social,Off,Release 1,Q21,Enable relationships within Social life.
+Control present,module.social.travel,Travel,Account,module.social,Off,Release 1,Q21,Enable travel within Social life.
+Area control,module.finance,Finance,Account,,Off,Release 1,Q20–22,"Track entered expenses, budgets and savings goals."
+Control present,module.finance.expenses,Expenses,Account,module.finance,Off,Release 1,Q21,Enable expenses within Finance.
+Control present,module.finance.budgets,Budgets,Account,module.finance,Off,Release 1,Q21,Enable budgets within Finance.
+Control present,module.finance.savings,Savings,Account,module.finance,Off,Release 1,Q21,Enable savings within Finance.
+Area control,module.tasks,Personal tasks,Account,,On,Release 1,Q20–22,"Capture, schedule and complete errands and responsibilities."
+Control present,module.tasks.quick_capture,Quick capture,Account,module.tasks,On,Release 1,Q21,Enable quick capture within Personal tasks.
+Control present,module.tasks.recurrence,Recurrence,Account,module.tasks,On,Release 1,Q21,Enable recurrence within Personal tasks.
+Control present,module.tasks.checklist,Checklist,Account,module.tasks,On,Release 1,Q21,Enable checklist within Personal tasks.
+Area control,module.habits,Habits,Account,,Off,Release 1,Q20–22,Record repeated behaviors and trends.
+Control present,module.habits.routines,Routines,Account,module.habits,Off,Release 1,Q21,Enable routines within Habits.
+Control present,module.habits.streaks,Streaks,Account,module.habits,Off,Release 1,Q21,Enable streaks within Habits.
+Control present,module.habits.reminders,Reminders,Account,module.habits,Off,Release 1,Q21,Enable reminders within Habits.
+Area control,module.wellness,Mental wellness,Account,,Off,Release 1,Q20–22,"Use voluntary mood, stress and energy reports in planning."
+Control present,module.wellness.mood,Mood,Account,module.wellness,Off,Release 1,Q21,Enable mood within Mental wellness.
+Control present,module.wellness.stress,Stress,Account,module.wellness,Off,Release 1,Q21,Enable stress within Mental wellness.
+Control present,module.wellness.energy,Energy,Account,module.wellness,Off,Release 1,Q21,Enable energy within Mental wellness.
+Area control,module.reading,Reading,Account,,Off,Release 1,Q20–22,"Track books, chapters and reading targets."
+Control present,module.reading.books,Books,Account,module.reading,Off,Release 1,Q21,Enable books within Reading.
+Control present,module.reading.targets,Targets,Account,module.reading,Off,Release 1,Q21,Enable targets within Reading.
+Control present,module.reading.progress,Progress,Account,module.reading,Off,Release 1,Q21,Enable progress within Reading.
+Area control,module.career,Career,Account,,Off,Release 1,Q20–22,"Manage applications, skills and career goals."
+Control present,module.career.applications,Applications,Account,module.career,Off,Release 1,Q21,Enable applications within Career.
+Control present,module.career.skills,Skills,Account,module.career,Off,Release 1,Q21,Enable skills within Career.
+Control present,module.career.interviews,Interviews,Account,module.career,Off,Release 1,Q21,Enable interviews within Career.
+Area control,module.wellbeing,Digital wellbeing,Account,,Off,Release 1,Q20–22,Track authorized activity and progressive interventions.
+Control present,module.wellbeing.screen_time,Screen time,Account,module.wellbeing,Off,Release 1,Q21,Enable screen time within Digital wellbeing.
+Control present,module.wellbeing.distraction_alerts,Distraction alerts,Account,module.wellbeing,Off,Release 1,Q21,Enable distraction alerts within Digital wellbeing.
+Control present,module.wellbeing.review,Review,Account,module.wellbeing,Off,Release 1,Q21,Enable review within Digital wellbeing.
+Area control,module.knowledge,Knowledge base,Account,,Off,Release 1,Q20–22,"Organize personal notes, ideas and resource metadata."
+Control present,module.knowledge.notes,Notes,Account,module.knowledge,Off,Release 1,Q21,Enable notes within Knowledge base.
+Control present,module.knowledge.links,Links,Account,module.knowledge,Off,Release 1,Q21,Enable links within Knowledge base.
+Control present,module.knowledge.metadata_search,Metadata search,Account,module.knowledge,Off,Release 1,Q21,Enable metadata search within Knowledge base.
+Control present,module.knowledge.selective_sync,Selective sync,Account,module.knowledge,Off,Release 1,Q21,Enable selective sync within Knowledge base.
+Area control,module.goals,Long-term goals,Account,,On,Release 1,Q20–22,"Forecast milestones, criteria and dependencies."
+Control present,module.goals.roadmap,Roadmap,Account,module.goals,On,Release 1,Q21,Enable roadmap within Long-term goals.
+Control present,module.goals.dependencies,Dependencies,Account,module.goals,On,Release 1,Q21,Enable dependencies within Long-term goals.
+Control present,module.goals.forecasts,Forecasts,Account,module.goals,On,Release 1,Q21,Enable forecasts within Long-term goals.
+Control present,module.goals.scenarios,Scenarios,Account,module.goals,On,Release 1,Q21,Enable scenarios within Long-term goals.
+Area control,module.schedule,Internal schedule,Account,,On,Release 1,Q20–22,"Display events, travel, protected blocks and deadlines."
+Control present,module.schedule.timeline,Timeline,Account,module.schedule,On,Release 1,Q21,Enable timeline within Internal schedule.
+Control present,module.schedule.travel_buffers,Travel buffers,Account,module.schedule,On,Release 1,Q21,Enable travel buffers within Internal schedule.
+Control present,module.schedule.recurring_events,Recurring events,Account,module.schedule,On,Release 1,Q21,Enable recurring events within Internal schedule.
+Area control,module.assistant,AI assistant,Account,,Off,Release 1,Q20–22,"Manage conversations, pending decisions and permitted actions."
+Control present,module.assistant.chat,Chat,Account,module.assistant,Off,Release 1,Q21,Enable chat within AI assistant.
+Control present,module.assistant.proactive_planning,Proactive planning,Account,module.assistant,Off,Release 1,Q21,Enable proactive planning within AI assistant.
+Control present,module.assistant.collaboration,Collaboration,Account,module.assistant,Off,Release 1,Q21,Enable collaboration within AI assistant.
+Control present,module.assistant.memory,Memory,Account,module.assistant,Off,Release 1,Q21,Enable memory within AI assistant.
+Control present,module.assistant.voice,Voice,Account,module.assistant,Off,Release 1,Q21,Enable voice within AI assistant.
+Control present,module.assistant.computer_actions,Computer actions,Account,module.assistant,Off,Release 1,Q21,Enable computer actions within AI assistant.
+Device time + metadata,integration.chrome,Chrome,Device,,Off,Release 1,Q55.01,Share permitted foreground learning activity and progress.
+Control present,integration.chrome.sync,Sync,Device,integration.chrome,Off,Release 1,Q55.01,Enable sync within Chrome.
+Control present,integration.chrome.ai_context,Ai context,Device,integration.chrome,Off,Release 1,Q55.01,Enable ai context within Chrome.
+Device time + metadata,integration.edge,Edge,Device,,Off,Release 1,Q55.01,Share permitted foreground learning activity and progress.
+Control present,integration.edge.sync,Sync,Device,integration.edge,Off,Release 1,Q55.01,Enable sync within Edge.
+Control present,integration.edge.ai_context,Ai context,Device,integration.edge,Off,Release 1,Q55.01,Enable ai context within Edge.
+Device time + metadata,integration.firefox,Firefox,Device,,Off,Release 1,Q55.02,Share permitted foreground learning activity and progress.
+Control present,integration.firefox.sync,Sync,Device,integration.firefox,Off,Release 1,Q55.02,Enable sync within Firefox.
+Control present,integration.firefox.ai_context,Ai context,Device,integration.firefox,Off,Release 1,Q55.02,Enable ai context within Firefox.
+Playlist preview + course totals,integration.youtube,YouTube,Device,,Off,Release 1,Q55.03,Import playlist metadata and supported progress.
+Control present,integration.youtube.sync,Sync,Device,integration.youtube,Off,Release 1,Q55.03,Enable sync within YouTube.
+Control present,integration.youtube.ai_context,Ai context,Device,integration.youtube,Off,Release 1,Q55.03,Enable ai context within YouTube.
+Entered course totals + time,integration.udemy,Udemy,Device,,Off,Release 1,Q55.04,Import permitted course structure and completion status.
+Control present,integration.udemy.sync,Sync,Device,integration.udemy,Off,Release 1,Q55.04,Enable sync within Udemy.
+Control present,integration.udemy.ai_context,Ai context,Device,integration.udemy,Off,Release 1,Q55.04,Enable ai context within Udemy.
+Entered course totals,integration.htb_academy,HTB Academy,Device,,Off,Release 1,Q55.05,Read supported learning progress only.
+Control present,integration.htb_academy.sync,Sync,Device,integration.htb_academy,Off,Release 1,Q55.05,Enable sync within HTB Academy.
+Control present,integration.htb_academy.ai_context,Ai context,Device,integration.htb_academy,Off,Release 1,Q55.05,Enable ai context within HTB Academy.
+Device time + metadata,integration.vscode,VS Code,Device,,Off,Release 1,Q55.06,Track project activity without source contents.
+Control present,integration.vscode.sync,Sync,Device,integration.vscode,Off,Release 1,Q55.06,Enable sync within VS Code.
+Control present,integration.vscode.ai_context,Ai context,Device,integration.vscode,Off,Release 1,Q55.06,Enable ai context within VS Code.
+Public issue preview + time,integration.github,GitHub,Device,,Off,Release 1,Q55.07,Associate approved project activity metadata with goals.
+Control present,integration.github.sync,Sync,Device,integration.github,Off,Release 1,Q55.07,Enable sync within GitHub.
+Control present,integration.github.ai_context,Ai context,Device,integration.github,Off,Release 1,Q55.07,Enable ai context within GitHub.
+Foreground quiet mode + time,integration.discord,Discord,Device,,Off,Release 1,Q55.08,Use authorized presence for quiet modes.
+Control present,integration.discord.sync,Sync,Device,integration.discord,Off,Release 1,Q55.08,Enable sync within Discord.
+Control present,integration.discord.ai_context,Ai context,Device,integration.discord,Off,Release 1,Q55.08,Enable ai context within Discord.
+Device time + metadata,integration.steam,Steam,Device,,Off,Release 1,Q55.09,Measure permitted gaming sessions.
+Control present,integration.steam.sync,Sync,Device,integration.steam,Off,Release 1,Q55.09,Enable sync within Steam.
+Control present,integration.steam.ai_context,Ai context,Device,integration.steam,Off,Release 1,Q55.09,Enable ai context within Steam.
+Windows playback + time,integration.spotify,Spotify,Device,,Off,Release 1,Q55.10,Offer focus playback and controls.
+Control present,integration.spotify.sync,Sync,Device,integration.spotify,Off,Release 1,Q55.10,Enable sync within Spotify.
+Control present,integration.spotify.ai_context,Ai context,Device,integration.spotify,Off,Release 1,Q55.10,Enable ai context within Spotify.
+Device time + metadata,integration.explorer,File Explorer,Device,,Off,Release 1,Q55.11,Open approved resources and organize file references.
+Control present,integration.explorer.sync,Sync,Device,integration.explorer,Off,Release 1,Q55.11,Enable sync within File Explorer.
+Control present,integration.explorer.ai_context,Ai context,Device,integration.explorer,Off,Release 1,Q55.11,Enable ai context within File Explorer.
+Optional health totals + time,integration.samsung_health,Samsung Health,Device,,Off,Release 1,Q55.12,Read separately permitted fitness or sleep records.
+Control present,integration.samsung_health.sync,Sync,Device,integration.samsung_health,Off,Release 1,Q55.12,Enable sync within Samsung Health.
+Control present,integration.samsung_health.ai_context,Ai context,Device,integration.samsung_health,Off,Release 1,Q55.12,Enable ai context within Samsung Health.
+Device time + metadata,integration.whatsapp,WhatsApp,Device,,Off,Release 1,Q55.13,Accept user-selected shared items.
+Control present,integration.whatsapp.sync,Sync,Device,integration.whatsapp,Off,Release 1,Q55.13,Enable sync within WhatsApp.
+Control present,integration.whatsapp.ai_context,Ai context,Device,integration.whatsapp,Off,Release 1,Q55.13,Enable ai context within WhatsApp.
+Bot preview + time,integration.telegram,Telegram,Device,,Off,Release 1,Q55.14,Handle deliberately enabled remote planner requests under the action policy.
+Control present,integration.telegram.sync,Sync,Device,integration.telegram,Off,Release 1,Q55.14,Enable sync within Telegram.
+Control present,integration.telegram.ai_context,Ai context,Device,integration.telegram,Off,Release 1,Q55.14,Enable ai context within Telegram.
+Device time + metadata,integration.obsidian,Obsidian,Device,,Off,Release 1,Q55.15,Link selected task or note metadata without ingesting study content.
+Control present,integration.obsidian.sync,Sync,Device,integration.obsidian,Off,Release 1,Q55.15,Enable sync within Obsidian.
+Control present,integration.obsidian.ai_context,Ai context,Device,integration.obsidian,Off,Release 1,Q55.15,Enable ai context within Obsidian.
+Task preview + time,integration.notion,Notion,Device,,Off,Release 1,Q55.15,Synchronize approved task fields and resource references.
+Control present,integration.notion.sync,Sync,Device,integration.notion,Off,Release 1,Q55.15,Enable sync within Notion.
+Control present,integration.notion.ai_context,Ai context,Device,integration.notion,Off,Release 1,Q55.15,Enable ai context within Notion.
+Control present,integration.windows,Windows system,Device,,Off,Release 1,Q55.16,"Expose approved active application, idle and action capabilities."
+Control present,integration.windows.sync,Sync,Device,integration.windows,Off,Release 1,Q55.16,Enable sync within Windows system.
+Control present,integration.windows.ai_context,Ai context,Device,integration.windows,Off,Release 1,Q55.16,Enable ai context within Windows system.
+Control present,integration.android,Android system,Device,,Off,Release 1,Q55.17,"Expose permitted activity, movement and charging events."
+Control present,integration.android.sync,Sync,Device,integration.android,Off,Release 1,Q55.17,Enable sync within Android system.
+Control present,integration.android.ai_context,Ai context,Device,integration.android,Off,Release 1,Q55.17,Enable ai context within Android system.
+Reviewed manifest + metadata,integration.custom,Custom integrations,Device,,Off,Release 1,Q55.18,Register reviewed extensions with declared permissions and individual switches.
+Control present,integration.custom.sync,Sync,Device,integration.custom,Off,Release 1,Q55.18,Enable sync within Custom integrations.
+Control present,integration.custom.ai_context,Ai context,Device,integration.custom,Off,Release 1,Q55.18,Enable ai context within Custom integrations.
+Control present,feature.planning,Adaptive scheduling,Account,,Off,Release 1,Q08–19,Control adaptive scheduling and its child switches.
+Control present,feature.planning.prioritization,Prioritization,Account,feature.planning,Off,Release 1,Q08–19,Enable prioritization within Adaptive scheduling.
+Control present,feature.planning.exam_minimums,Exam minimums,Account,feature.planning,Off,Release 1,Q08–19,Enable exam minimums within Adaptive scheduling.
+Control present,feature.planning.estimates,Estimates,Account,feature.planning,Off,Release 1,Q08–19,Enable estimates within Adaptive scheduling.
+Control present,feature.planning.reflow,Reflow,Account,feature.planning,Off,Release 1,Q08–19,Enable reflow within Adaptive scheduling.
+Control present,feature.planning.undo,Undo,Account,feature.planning,Off,Release 1,Q08–19,Enable undo within Adaptive scheduling.
+Control present,feature.planning.daily_briefing,Daily briefing,Account,feature.planning,Off,Release 1,Q08–19,Enable daily briefing within Adaptive scheduling.
+Control present,feature.planning.evening_review,Evening review,Account,feature.planning,Off,Release 1,Q08–19,Enable evening review within Adaptive scheduling.
+Control present,feature.focus,Focus timer,Account,,Off,Release 1,Q16–17,Control focus timer and its child switches.
+Control present,feature.focus.pomodoro,Pomodoro,Account,feature.focus,Off,Release 1,Q16–17,Enable pomodoro within Focus timer.
+Control present,feature.focus.extensions,Extensions,Account,feature.focus,Off,Release 1,Q16–17,Enable extensions within Focus timer.
+Control present,feature.focus.experiments,Experiments,Account,feature.focus,Off,Release 1,Q16–17,Enable experiments within Focus timer.
+Control present,feature.focus.break_adjustment,Break adjustment,Account,feature.focus,Off,Release 1,Q16–17,Enable break adjustment within Focus timer.
+Control present,feature.revision,Revision,Account,,Off,Release 1,Q46,Control revision and its child switches.
+Control present,feature.revision.self_ratings,Self ratings,Account,feature.revision,Off,Release 1,Q46,Enable self ratings within Revision.
+Control present,feature.revision.manual_results,Manual results,Account,feature.revision,Off,Release 1,Q46,Enable manual results within Revision.
+Control present,feature.revision.spaced_review,Spaced review,Account,feature.revision,Off,Release 1,Q46,Enable spaced review within Revision.
+Control present,feature.revision.weak_topics,Weak topics,Account,feature.revision,Off,Release 1,Q46,Enable weak topics within Revision.
+Control present,feature.observation,Activity awareness,Device,,Off,Release 1,Q13–15,Control activity awareness and its child switches.
+Control present,feature.observation.study_detection,Study detection,Device,feature.observation,Off,Release 1,Q13–15,Enable study detection within Activity awareness.
+Control present,feature.observation.practice_detection,Practice detection,Device,feature.observation,Off,Release 1,Q13–15,Enable practice detection within Activity awareness.
+Planned,feature.observation.local_screen_analysis,Local screen analysis,Device,feature.observation,Off,Release 1,Q13–15,Enable local screen analysis within Activity awareness.
+Control present,feature.observation.app_usage,App usage,Device,feature.observation,Off,Release 1,Q13–15,Enable app usage within Activity awareness.
+Control present,feature.observation.charging,Charging,Device,feature.observation,Off,Release 1,Q13–15,Enable charging within Activity awareness.
+Control present,feature.observation.movement,Movement,Device,feature.observation,Off,Release 1,Q13–15,Enable movement within Activity awareness.
+Control present,feature.desktop,Desktop surfaces,Device,,Off,Release 1,Q51,Control desktop surfaces and its child switches.
+Control present,feature.desktop.tray,Tray,Device,feature.desktop,Off,Release 1,Q51,Enable tray within Desktop surfaces.
+Control present,feature.desktop.launcher,Launcher,Device,feature.desktop,Off,Release 1,Q51,Enable launcher within Desktop surfaces.
+Control present,feature.desktop.quick_capture,Quick capture,Device,feature.desktop,Off,Release 1,Q51,Enable quick capture within Desktop surfaces.
+Control present,feature.desktop.floating_widget,Floating widget,Device,feature.desktop,Off,Release 1,Q51,Enable floating widget within Desktop surfaces.
+Control present,feature.desktop.focus_overlay,Focus overlay,Device,feature.desktop,Off,Release 1,Q51,Enable focus overlay within Desktop surfaces.
+Control present,feature.desktop.desktop_widgets,Desktop widgets,Device,feature.desktop,Off,Release 1,Q51,Enable desktop widgets within Desktop surfaces.
+Control present,feature.desktop.context_assistant,Context assistant,Device,feature.desktop,Off,Release 1,Q51,Enable context assistant within Desktop surfaces.
+Control present,feature.desktop.fullscreen_hide,Fullscreen hide,Device,feature.desktop,Off,Release 1,Q51,Enable fullscreen hide within Desktop surfaces.
+Control present,feature.desktop.multiple_monitors,Multiple monitors,Device,feature.desktop,Off,Release 1,Q51,Enable multiple monitors within Desktop surfaces.
+Control present,feature.android,Android surfaces,Device,,Off,Release 1,Q53,Control android surfaces and its child switches.
+Control present,feature.android.home_widgets,Home widgets,Device,feature.android,Off,Release 1,Q53,Enable home widgets within Android surfaces.
+Control present,feature.android.quick_tiles,Quick tiles,Device,feature.android,Off,Release 1,Q53,Enable quick tiles within Android surfaces.
+Control present,feature.android.active_timer,Active timer,Device,feature.android,Off,Release 1,Q53,Enable active timer within Android surfaces.
+Control present,feature.android.lock_screen,Lock screen,Device,feature.android,Off,Release 1,Q53,Enable lock screen within Android surfaces.
+Control present,feature.android.share_target,Share target,Device,feature.android,Off,Release 1,Q53,Enable share target within Android surfaces.
+Control present,feature.android.shortcuts,Shortcuts,Device,feature.android,Off,Release 1,Q53,Enable shortcuts within Android surfaces.
+Control present,feature.android.dynamic_widgets,Dynamic widgets,Device,feature.android,Off,Release 1,Q53,Enable dynamic widgets within Android surfaces.
+Control present,feature.android.samsung,Samsung,Device,feature.android,Off,Release 1,Q53,Enable samsung within Android surfaces.
+Control present,feature.dashboard,Home layout,Account,,Off,Release 1,Q49–50,Control home layout and its child switches.
+Control present,feature.dashboard.timeline,Timeline,Account,feature.dashboard,Off,Release 1,Q49–50,Enable timeline within Home layout.
+Control present,feature.dashboard.checklist,Checklist,Account,feature.dashboard,Off,Release 1,Q49–50,Enable checklist within Home layout.
+Control present,feature.dashboard.goal_progress,Goal progress,Account,feature.dashboard,Off,Release 1,Q49–50,Enable goal progress within Home layout.
+Control present,feature.dashboard.timer,Timer,Account,feature.dashboard,Off,Release 1,Q49–50,Enable timer within Home layout.
+Control present,feature.dashboard.daily_progress,Daily progress,Account,feature.dashboard,Off,Release 1,Q49–50,Enable daily progress within Home layout.
+Control present,feature.dashboard.ai_briefing,Ai briefing,Account,feature.dashboard,Off,Release 1,Q49–50,Enable ai briefing within Home layout.
+Control present,feature.dashboard.assistant_bar,Assistant bar,Account,feature.dashboard,Off,Release 1,Q49–50,Enable assistant bar within Home layout.
+Control present,feature.dashboard.search,Search,Account,feature.dashboard,Off,Release 1,Q49–50,Enable search within Home layout.
+Control present,feature.dashboard.named_layouts,Named layouts,Account,feature.dashboard,Off,Release 1,Q49–50,Enable named layouts within Home layout.
+Control present,feature.dashboard.focus_view,Focus view,Account,feature.dashboard,Off,Release 1,Q49–50,Enable focus view within Home layout.
+Control present,feature.notifications,Notification routing,Account,,Off,Release 1,Q52,Control notification routing and its child switches.
+Control present,feature.notifications.active_device,Active device,Account,feature.notifications,Off,Release 1,Q52,Enable active device within Notification routing.
+Control present,feature.notifications.deduplication,Deduplication,Account,feature.notifications,Off,Release 1,Q52,Enable deduplication within Notification routing.
+Control present,feature.notifications.dismissal,Dismissal,Account,feature.notifications,Off,Release 1,Q52,Enable dismissal within Notification routing.
+Control present,feature.notifications.escalation,Escalation,Account,feature.notifications,Off,Release 1,Q52,Enable escalation within Notification routing.
+Control present,feature.notifications.quiet_contexts,Quiet contexts,Account,feature.notifications,Off,Release 1,Q52,Enable quiet contexts within Notification routing.
+Control present,feature.notifications.quick_actions,Quick actions,Account,feature.notifications,Off,Release 1,Q52,Enable quick actions within Notification routing.
+Control present,feature.notifications.priorities,Priorities,Account,feature.notifications,Off,Release 1,Q52,Enable priorities within Notification routing.
+Control present,feature.notifications.bundles,Bundles,Account,feature.notifications,Off,Release 1,Q52,Enable bundles within Notification routing.
+Control present,feature.notifications.learning,Learning,Account,feature.notifications,Off,Release 1,Q52,Enable learning within Notification routing.
+Control present,feature.notifications.sounds,Sounds,Account,feature.notifications,Off,Release 1,Q52,Enable sounds within Notification routing.
+Control present,feature.notifications.spoken_alerts,Spoken alerts,Account,feature.notifications,Off,Release 1,Q52,Enable spoken alerts within Notification routing.
+Control present,feature.voice,Voice controls,Device,module.assistant,Off,Release 1,Q35,Control voice controls and its child switches.
+Control present,feature.voice.push_to_talk,Push to talk,Device,feature.voice,Off,Release 1,Q35,Enable push to talk within Voice controls.
+Control present,feature.voice.wake_word,Wake word,Device,feature.voice,Off,Release 1,Q35,Enable wake word within Voice controls.
+Control present,feature.voice.mixed_language,Mixed language,Device,feature.voice,Off,Release 1,Q35,Enable mixed language within Voice controls.
+Control present,feature.voice.interruptible_speech,Interruptible speech,Device,feature.voice,Off,Release 1,Q35,Enable interruptible speech within Voice controls.
+Control present,feature.voice.local_speech,Local speech,Device,feature.voice,Off,Release 1,Q35,Enable local speech within Voice controls.
+Control present,feature.voice.cloud_speech,Cloud speech,Device,feature.voice,Off,Release 1,Q35,Enable cloud speech within Voice controls.
+Control present,feature.voice.quiet_mode,Quiet mode,Device,feature.voice,Off,Release 1,Q35,Enable quiet mode within Voice controls.
+Control present,feature.voice.spoken_briefing,Spoken briefing,Device,feature.voice,Off,Release 1,Q35,Enable spoken briefing within Voice controls.
+Control present,feature.routing,Provider orchestration,Account,module.assistant,Off,Release 1,Q27–29,Control provider orchestration and its child switches.
+Control present,feature.routing.manual,Manual,Account,feature.routing,Off,Release 1,Q27–29,Enable manual within Provider orchestration.
+Control present,feature.routing.priority,Priority,Account,feature.routing,Off,Release 1,Q27–29,Enable priority within Provider orchestration.
+Control present,feature.routing.fallback,Fallback,Account,feature.routing,Off,Release 1,Q27–29,Enable fallback within Provider orchestration.
+Control present,feature.routing.task_routing,Task routing,Account,feature.routing,Off,Release 1,Q27–29,Enable task routing within Provider orchestration.
+Control present,feature.routing.collaboration,Collaboration,Account,feature.routing,Off,Release 1,Q27–29,Enable collaboration within Provider orchestration.
+Control present,feature.routing.usage_metrics,Usage metrics,Account,feature.routing,Off,Release 1,Q27–29,Enable usage metrics within Provider orchestration.
+Control present,feature.routing.performance_learning,Performance learning,Account,feature.routing,Off,Release 1,Q27–29,Enable performance learning within Provider orchestration.
+Control present,feature.memory,Assistant memory,Account,module.assistant,Off,Release 1,Q30,Control assistant memory and its child switches.
+Control present,feature.memory.working,Working,Account,feature.memory,Off,Release 1,Q30,Enable working within Assistant memory.
+Control present,feature.memory.short_term,Short term,Account,feature.memory,Off,Release 1,Q30,Enable short term within Assistant memory.
+Control present,feature.memory.preferences,Preferences,Account,feature.memory,Off,Release 1,Q30,Enable preferences within Assistant memory.
+Control present,feature.memory.behavior,Behavior,Account,feature.memory,Off,Release 1,Q30,Enable behavior within Assistant memory.
+Control present,feature.memory.episodes,Episodes,Account,feature.memory,Off,Release 1,Q30,Enable episodes within Assistant memory.
+Control present,feature.memory.forecasts,Forecasts,Account,feature.memory,Off,Release 1,Q30,Enable forecasts within Assistant memory.
+Control present,feature.memory.pinning,Pinning,Account,feature.memory,Off,Release 1,Q30,Enable pinning within Assistant memory.
+Control present,feature.memory.summarization,Summarization,Account,feature.memory,Off,Release 1,Q30,Enable summarization within Assistant memory.
+Control present,feature.automation,Desktop actions,Device,module.assistant,Off,Release 1,Q33,Control desktop actions and its child switches.
+Control present,feature.automation.open_application,Open application,Device,feature.automation,Off,Release 1,Q33,Enable open application within Desktop actions.
+Control present,feature.automation.open_resource,Open resource,Device,feature.automation,Off,Release 1,Q33,Enable open resource within Desktop actions.
+Control present,feature.automation.manage_files,Manage files,Device,feature.automation,Off,Release 1,Q33,Enable manage files within Desktop actions.
+Control present,feature.automation.close_application,Close application,Device,feature.automation,Off,Release 1,Q33,Enable close application within Desktop actions.
+Control present,feature.automation.system_action,System action,Device,feature.automation,Off,Release 1,Q33,Enable system action within Desktop actions.
+Review handoff,feature.automation.external_message,External message,Device,feature.automation,Off,Release 1,Q33,Enable external message within Desktop actions.
+Review handoff,feature.automation.purchase,Purchase,Device,feature.automation,Off,Release 1,Q33,Enable purchase within Desktop actions.
+Control present,provider.codex,Codex,Device,feature.routing,Off,Release 1,Q27,Allow authorized requests through a verified local adapter.
+Control present,provider.antigravity,Antigravity,Device,feature.routing,Off,Release 1,Q27,Allow authorized requests through a verified local adapter.
+Control present,provider.opencode,OpenCode,Device,feature.routing,Off,Release 1,Q27,Allow authorized requests through a verified local adapter.
+Deferred,future.materials,Study-content AI,Unavailable,,Locked,Deferred,Q48,Contract only. No access to lesson contents.
+Deferred,future.materials.processing,Processing,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.semantic_search,Semantic search,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.tutor,Tutor,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.knowledge_graph,Knowledge graph,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.quizzes,Quizzes,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.flashcards,Flashcards,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.mind_maps,Mind maps,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.summaries,Summaries,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.source_citations,Source citations,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.materials.study_guides,Study guides,Unavailable,future.materials,Locked,Deferred,Q48,Future contract only. No release implementation.
+Deferred,future.api,Direct AI APIs,Unavailable,,Locked,Deferred,Q27,Reserved for later review.
+Deferred,future.calendar,External calendars,Unavailable,,Locked,Deferred,Q54,Reserved for later review.
+Deferred,future.commercial,Commercial operations,Unavailable,,Locked,Deferred,Q59,Reserved for later review.
+Deferred,future.hosting,Self-hosting,Unavailable,,Locked,Deferred,Q59,Reserved for later review.
+Deferred,future.other_os,Other desktop systems,Unavailable,,Locked,Deferred,Q23,Reserved for later review.

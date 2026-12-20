@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "RUSTYDAY",
+  "version": "0.11.0",
+  "identifier": "app.rustyday.planner",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "RUSTYDAY",
+        "visible": false,
+        "width": 1220,
+        "height": 840,
+        "minWidth": 800,
+        "minHeight": 600,
+        "resizable": true,
+        "additionalBrowserArgs": "--disable-gpu --disable-extensions --disable-background-networking --enable-low-end-device-mode --js-flags=--optimize-for-size --renderer-process-limit=1 --disable-gpu-compositing --disable-software-rasterizer --in-process-gpu",
+        "create": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost https://api.github.com https://*.supabase.co wss://*.supabase.co; img-src 'self' asset: data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "resources": ["rdvoice.exe"],
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/icon.ico",
+      "icons/icon.png"
+    ]
+  }
+}

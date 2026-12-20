@@ -1,0 +1,8 @@
+{
+ "manifest_version":3,
+ "name":"RUSTYDAY · Course progress",
+ "version":"0.2.0",
+ "description":"Record selected course progress without reading study pages.",
+ "permissions":["activeTab","storage"],
+ "action":{"default_title":"Record course progress","default_popup":"popup.html"}
+}

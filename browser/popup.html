@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>RUSTYDAY</title>
+<style>
+body{font:15px/1.5 system-ui;background:#1e1b19;color:#fff6e9;width:300px;padding:16px}b{color:#ff8a5f;font-weight:900}label,button,input{display:block}input,button{box-sizing:border-box;width:100%;padding:10px;border:1px solid #493f39;color:inherit;background:#2a2522;border-radius:9px;margin:6px 0 14px}button{background:#ff793f;color:#1e1b19;font-weight:bold;cursor:pointer}small{color:#c6b7a9}#reset{color:#ffc478;background:none}
+</style><b>RUSTYDAY</b><h2>Course progress</h2><p id="domain"></p>
+<form><label>Course label<input id="course" required maxlength="80"></label>
+<label>Completed since last update<input type="number" id="qty" required min="1" max="9999" value="1"></label>
+<button type="submit">Copy progress</button></form><small id="info">Paste into Settings → Connections on your PC. The extension reads only the site hostname when opened.</small>
+<button id="reset">Forget saved labels</button><script src="popup.js"></script></html>

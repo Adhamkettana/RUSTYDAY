@@ -1,0 +1,180 @@
+{
+  "version": "0.10.0",
+  "date": "2026-12-20",
+  "pcmSeconds": 7.025,
+  "windowsDecoder": [
+    {
+      "seconds": 4.23,
+      "peakMiB": 250.9,
+      "commitMiB": 566.9
+    },
+    {
+      "seconds": 4.18,
+      "peakMiB": 250.8,
+      "commitMiB": 566.9
+    },
+    {
+      "seconds": 4.36,
+      "peakMiB": 250.9,
+      "commitMiB": 566.9
+    }
+  ],
+  "windowsClient": [
+    {
+      "sec": 5,
+      "ws": 24.4,
+      "priv": 3.7,
+      "children": 0
+    },
+    {
+      "sec": 10,
+      "ws": 24.4,
+      "priv": 3.7,
+      "children": 0
+    },
+    {
+      "sec": 15,
+      "ws": 24.4,
+      "priv": 3.7,
+      "children": 0
+    },
+    {
+      "sec": 20,
+      "ws": 24.5,
+      "priv": 3.9,
+      "children": 0
+    },
+    {
+      "sec": 25,
+      "ws": 24.6,
+      "priv": 4.0,
+      "children": 0
+    },
+    {
+      "sec": 30,
+      "ws": 24.6,
+      "priv": 4.0,
+      "children": 0
+    },
+    {
+      "sec": 35,
+      "ws": 24.6,
+      "priv": 4.0,
+      "children": 0
+    },
+    {
+      "sec": 40,
+      "ws": 24.6,
+      "priv": 4.0,
+      "children": 0
+    },
+    {
+      "sec": 45,
+      "ws": 24.7,
+      "priv": 4.1,
+      "children": 0
+    },
+    {
+      "sec": 50,
+      "ws": 24.5,
+      "priv": 3.8,
+      "children": 0
+    },
+    {
+      "sec": 55,
+      "ws": 24.4,
+      "priv": 3.9,
+      "children": 0
+    },
+    {
+      "sec": 60,
+      "ws": 24.4,
+      "priv": 3.9,
+      "children": 0
+    }
+  ],
+  "windowsEditorReturn": [
+    {
+      "Processes": 6,
+      "TotalWorkingSetMiB": 255.0,
+      "WebViewMiB": 227.0,
+      "PrivateMiB": 105.6
+    },
+    {
+      "Processes": 6,
+      "TotalWorkingSetMiB": 257.5,
+      "WebViewMiB": 229.5,
+      "PrivateMiB": 103.4
+    },
+    {
+      "Processes": 5,
+      "TotalWorkingSetMiB": 238.5,
+      "WebViewMiB": 207.8,
+      "PrivateMiB": 67.0
+    },
+    {
+      "Processes": 1,
+      "TotalWorkingSetMiB": 30.7,
+      "WebViewMiB": 0.0,
+      "PrivateMiB": 6.7
+    },
+    {
+      "Processes": 1,
+      "TotalWorkingSetMiB": 30.7,
+      "WebViewMiB": 0.0,
+      "PrivateMiB": 6.7
+    },
+    {
+      "Processes": 1,
+      "TotalWorkingSetMiB": 30.7,
+      "WebViewMiB": 0.0,
+      "PrivateMiB": 6.7
+    }
+  ],
+  "windowsLabs": [
+    "Mode                  State               Processes ResidentMiB PrivateMiB",
+    "----                  -----               --------- ----------- ----------",
+    "--dashboard-test      Local dashboard             1       17.70       3.10",
+    "--dashboard-test      Local dashboard             1       17.70       3.00",
+    "--dashboard-test      Local dashboard             1       17.70       3.10",
+    "--busy-dashboard-test Local, 1,500 tasks          1       18.20       3.50",
+    "--resource-test       Core with tray              1       14.40       2.50",
+    "--resource-test       Timer                       1       14.40       2.60",
+    "--resource-test       Widget (hidden)             1       14.50       2.60",
+    "--compact-test        Today mini (hidden)         1       14.80       2.60",
+    "--workload-test       Window loaded               6      261.50     107.50",
+    "--workload-test       Timer after close           1       30.40       6.00",
+    "--self-test           Window loaded               6      355.10     104.30",
+    "--self-test           Timer after close           1       30.50       6.20",
+    "--self-test           Window loaded               6      263.20     104.40",
+    "--self-test           Timer after close           1       30.30       6.00",
+    "--self-test           Window loaded               6      264.20     107.10",
+    "--self-test           Timer after close           1       30.50       6.80"
+  ],
+  "samsungAppPssKiB": [
+    75969,
+    71484,
+    71109,
+    71106,
+    71099,
+    71098,
+    69239,
+    69238,
+    69400,
+    69386,
+    69382,
+    62751
+  ],
+  "samsungDecoderPssKiB": [
+    28034,
+    206795,
+    275341,
+    275345,
+    275356,
+    275299,
+    275064,
+    277073
+  ],
+  "samsungInstrumentationSeconds": 4.969,
+  "samsungSilenceAndLongSeconds": 9.46
+}
